@@ -172,7 +172,7 @@ namespace wk::AtlasGenerator {
     public:
         // Split arbitrary float points into nine float-guide-clipped paths.
         // Appends paths to `result`; performs no vertex/UV quantization.
-        static void Generate9Slice(const RectF& guide,
+        static void generate_9slice(const RectF& guide,
                                    Container<Container<PointF>>& result,
                                    const Container<PointF>& points);
 

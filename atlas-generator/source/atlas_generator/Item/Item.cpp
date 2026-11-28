@@ -308,7 +308,7 @@ namespace wk::AtlasGenerator {
         return result;
     }
 
-    void Item::Generate9Slice(const RectF& guide,
+    void Item::generate_9slice(const RectF& guide,
                               Container<Container<PointF>>& result,
                               const Container<PointF>& points) {
         if (points.empty())
@@ -425,7 +425,7 @@ namespace wk::AtlasGenerator {
         }
 
         Container<Container<PointF>> paths;
-        Generate9Slice(guide, paths, subject);
+        generate_9slice(guide, paths, subject);
 
         for (const Container<PointF>& clipped : paths) {
             Container<Vertex>& result_path = result.emplace_back();

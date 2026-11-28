@@ -245,7 +245,9 @@ namespace wk::AtlasGenerator {
                     continue;
                 }
 
-                Memory::copy(pixel, atlas.at(dstW, dstH), input.pixel_size());
+                Memory::copy(pixel,
+                             atlas.at(static_cast<Image::SizeT>(dstW), static_cast<Image::SizeT>(dstH)),
+                             input.pixel_size());
             }
         }
     };
